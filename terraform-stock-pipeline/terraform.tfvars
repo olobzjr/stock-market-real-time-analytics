@@ -1,0 +1,9 @@
+project_name            = "stock-analytics"
+aws_region              = "eu-central-1"
+kinesis_shard_count     = 1
+kinesis_retention_hours = 24
+price_change_threshold  = 5
+alert_email             = "olobayodaniel@gmail.com"
+lambda_batch_size       = 100
+log_retention_days      = 14
+moving_average_window   = 20
